@@ -1,0 +1,29 @@
+# Model files (too large for GitHub - download separately)
+*.pkl
+*.safetensors
+*.pt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Training checkpoints
+distilbert_results/
+
+# Logs
+logs/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
