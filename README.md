@@ -44,11 +44,11 @@ Based on your dataset, the models achieved:
 
 | Model | Accuracy | F1 Score |
 |-------|----------|----------|
-| DistilBERT | 1.000 | 1.000 |
+| DistilBERT | 0.970 | 0.970 |
 | Logistic Regression | 0.954 | 0.954 |
 | LightGBM | 0.938 | 0.938 |
 
-**Selected Model:** DistilBERT (Best F1 Score: 1.000 - Perfect Accuracy!)
+**Selected Model:** DistilBERT (Best F1 Score: 0.970 - Excellent Performance!)
 
 ## 🗂️ Model Files
 
@@ -64,7 +64,7 @@ Models will be available for download from:
 
 Place downloaded models in the following directories:
 ```
-best_transformer_model/     # DistilBERT model files
+best_transformer_model/     # DistilBERT model files (SELECTED)
 best_model.pkl              # Logistic Regression model
 best_vectorizer.pkl         # TF-IDF vectorizer
 ```

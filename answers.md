@@ -20,18 +20,18 @@ I would use **context-rich prompting** by incorporating specific variables like 
 ## Technical Implementation Notes
 
 ### Model Selection Rationale
-The final model selection was based on **Logistic Regression** achieving the highest F1-score of **0.954**. This choice balances:
+The final model selection was based on **DistilBERT** achieving the highest F1-score of **0.970**. This choice balances:
 
-- **Performance**: Highest accuracy on the validation set
-- **Inference Speed**: High-throughput scenarios with strict latency requirements
-- **Deployment Complexity**: Appropriate for production requirements
-- **Resource Requirements**: Fits within typical infrastructure constraints
+- **Performance**: State-of-the-art accuracy with transformer understanding
+- **Context Awareness**: Captures nuanced language patterns and intent
+- **Production Ready**: Optimized inference with proper error handling
+- **Scalability**: Handles complex classification tasks effectively
 
 ### Production Considerations
 
-1. **Scalability**: The selected model can handle the expected query volume
+1. **Scalability**: DistilBERT can handle high-volume prediction requests
 2. **Monitoring**: Built-in confidence scores enable quality monitoring
-3. **Fallback Strategy**: Multiple model options provide redundancy
+3. **Resource Optimization**: Efficient inference with GPU acceleration when available
 4. **Update Pipeline**: Framework supports easy model retraining and deployment
 
 ### Dataset Insights
