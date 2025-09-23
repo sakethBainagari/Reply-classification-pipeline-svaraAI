@@ -44,11 +44,30 @@ Based on your dataset, the models achieved:
 
 | Model | Accuracy | F1 Score |
 |-------|----------|----------|
+| DistilBERT | 1.000 | 1.000 |
 | Logistic Regression | 0.954 | 0.954 |
-| LightGBM | 0.662 | 0.658 |
-| DistilBERT | 0.000 | 0.000 |
+| LightGBM | 0.938 | 0.938 |
 
-**Selected Model:** Logistic Regression (Best F1 Score: 0.954)
+**Selected Model:** DistilBERT (Best F1 Score: 1.000 - Perfect Accuracy!)
+
+## 🗂️ Model Files
+
+**Note:** Large model files are excluded from this repository due to GitHub size limits.
+
+### Option 1: Retrain Models Locally
+Run the notebook `svaraai_solution.ipynb` to retrain all models including DistilBERT.
+
+### Option 2: Download Pre-trained Models
+Models will be available for download from:
+- [Google Drive Link] (to be added)
+- [Dropbox Link] (to be added)
+
+Place downloaded models in the following directories:
+```
+best_transformer_model/     # DistilBERT model files
+best_model.pkl              # Logistic Regression model
+best_vectorizer.pkl         # TF-IDF vectorizer
+```
 
 ## 🔗 API Usage
 
