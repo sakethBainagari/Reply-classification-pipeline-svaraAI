@@ -15,29 +15,3 @@ I'd implement fairness testing across demographic groups and communication style
 
 I'd use context-rich prompting by incorporating specific details like company information, recent news, and prospect roles, combined with few-shot examples of personalized emails. Chain-of-thought prompting would help the LLM analyze prospects before crafting messages, while constraint-based requirements ensure specific personalization elements are included.
 
----
-
-## Technical Implementation Notes
-
-### Model Selection Rationale
-The final model selection was based on **DistilBERT** achieving the highest F1-score of **0.970**. This choice balances:
-
-- **Performance**: State-of-the-art accuracy with transformer understanding
-- **Context Awareness**: Captures nuanced language patterns and intent
-- **Production Ready**: Optimized inference with proper error handling
-- **Scalability**: Handles complex classification tasks effectively
-
-### Production Considerations
-
-1. **Scalability**: DistilBERT can handle high-volume prediction requests
-2. **Monitoring**: Built-in confidence scores enable quality monitoring
-3. **Resource Optimization**: Efficient inference with GPU acceleration when available
-4. **Update Pipeline**: Framework supports easy model retraining and deployment
-
-### Dataset Insights
-- **Total Samples**: 321 email replies processed
-- **Class Distribution**: {'neutral': np.int64(121), 'positive': np.int64(114), 'negative': np.int64(86)}
-- **Text Characteristics**: Average 4.7 words per reply
-- **Data Quality**: -1808 samples removed during cleaning
-
-This implementation provides a robust foundation for production deployment while maintaining flexibility for future improvements and scaling.

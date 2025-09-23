@@ -137,6 +137,3 @@ svaraai-reply-classifier/
 - Automatic model loading
 - Error handling and validation
 
-## 📞 Support
-
-For questions about this implementation, refer to the notebook comments or the strategic answers in `answers.md`.
