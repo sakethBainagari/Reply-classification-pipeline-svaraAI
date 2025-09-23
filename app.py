@@ -50,8 +50,8 @@ def advanced_preprocess_text(text):
     return text
 
 # Load the best model - you'll need to determine this from the notebook
-# For now, let's assume Logistic Regression is best (update based on your results)
-best_model_name = 'Logistic Regression'  # Update this based on notebook results
+# For now, let's assume DistilBERT is best (update based on your results)
+best_model_name = 'DistilBERT'  # Updated to match your best performing model
 
 # API Models
 class PredictionRequest(BaseModel):
@@ -131,9 +131,12 @@ def predict_single(text: str) -> tuple:
         raise ValueError("Text cannot be empty")
 
     if best_model_name == 'DistilBERT' and loaded_classifier:
-        # For DistilBERT, you'd need the label mapping from the notebook
+        # For DistilBERT, you'll need the label mapping from the notebook
         result = loaded_classifier(text)
-        pred_label = result[0]['label'].lower()
+        # Map the label indices to actual class names
+        label_mapping = {0: 'negative', 1: 'neutral', 2: 'positive'}  # Based on your dataset
+        pred_label_idx = int(result[0]['label'].split('_')[1])  # Extract number from 'label_2'
+        pred_label = label_mapping.get(pred_label_idx, result[0]['label'])
         confidence = float(result[0]['score'])
 
     elif loaded_model and loaded_vectorizer:
