@@ -137,3 +137,19 @@ svaraai-reply-classifier/
 - Automatic model loading
 - Error handling and validation
 
+## 🎥 Video Demonstration
+
+**Demo Video**:
+
+The video demonstrates:
+- Complete ML pipeline execution
+- API server startup and testing
+- Single and batch email classification
+- Interactive API documentation usage
+- Model performance discussion
+
+**Video Link**: https://drive.google.com/file/d/1o8LON24lZgep7hJollFL_tYgnEZAk5Et/view?usp=sharing
+
+---
+
+
